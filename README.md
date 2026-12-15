@@ -20,6 +20,3 @@ orders: orders_id, employee_id, product_id, customer_id, transaction_type, trans
 Зв’язки: department – employee (1:N); employee – employee (керівник, 0..1:N); employee – orders (1:N); customer – orders (1:N); product – orders (1:N). Один запис продажу відповідає одному товару. Діаграма міститься у файлі Company.drawio.
 
 Необов’язкові поля: building_no, discount, manager_id, bonus. Назви genger та manufacture залишено відповідно до завдання.
-
-## ER-діаграма
-[Company.drawio](Company.drawio) — відкрити в diagrams.net.
