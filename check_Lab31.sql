@@ -1,0 +1,13 @@
+USE company;
+SELECT * FROM department;
+SELECT COUNT(*) AS department_rows FROM department;
+SELECT * FROM employee;
+SELECT COUNT(*) AS employee_rows FROM employee;
+SELECT * FROM customer;
+SELECT COUNT(*) AS customer_rows FROM customer;
+SELECT * FROM product;
+SELECT COUNT(*) AS product_rows FROM product;
+SELECT * FROM invoice;
+SELECT COUNT(*) AS invoice_rows FROM invoice;
+SELECT * FROM orders;
+SELECT COUNT(*) AS orders_rows FROM orders;
